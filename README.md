@@ -73,7 +73,7 @@ An OpenAI large language model was used to compare national firearm licensing le
 The results from the pairwise comparisons were used to estimate the relative restrictiveness of firearm licensing legislation using a Bradley-Terry model. The model produced ability scores for each country based on its pairwise comparison outcomes, while also taking into account the relative strength of the countries it was compared against. These scores were then used to rank the restrictiveness of firearm licensing legislation across countries.
 
 ### Validation
-The resulting rankings were compared against those produced by Hurka and Knill in 2010 to evaluate the relationship between the two rankings. Kendall's rank correlation and Spearman's rank correlation were used to measure the agreement between the two rankings.
+The resulting rankings of 16 Western European countries were compared against those produced by Hurka and Knill in 2010 to evaluate the relationship between the two rankings. Kendall's rank correlation and Spearman's rank correlation were used to measure the agreement between the two rankings.
 
 ### Linear Regression
 Linear regression was used to examine the relationship between firearm legislation restrictiveness and firearm-related outcomes across countries. The study examined the relationship between the Bradley-Terry ability scores, estimates of unregistered and illicit firearms, and firearm-related deaths. Rates per 100,000 people were calculated for the firearm-related outcomes to account for differences in population size across countries.
@@ -89,3 +89,8 @@ The Bradley-Terry model produced ability scores for 189 countries. The countries
 | Timor-Leste | 13.13548 | 3 | Comoros | -2.06077 | 187 |
 | North Korea | 12.62793 | 4 | United States of America | -1.37265 | 186 |
 | Liberia | 12.42860 | 5 | Tonga | -1.16650 | 185 |
+
+### Validation Results
+The rankings of 16 Western European countries were compared to those produced by Hurka and Knill using the exact same countries. The comparisons produced a Spearman's rank correlation coefficient of 0.36 and a Kendall's rank correlation coefficient of 0.27. However, neither relationship was statistically significant, indicating weak agreement between the two rankings.
+
+### Linear Regression Results
