@@ -17,5 +17,15 @@ This project was completed with guidance and support from Dr. Wu, whose support 
  - RStudio
 ### Python Libraries
  - pandas
- - numpy
- - 
+ - random
+ - os
+ - openai
+### R Libraries
+ - haven
+ - ggplot2
+ - stringr
+ - dplyr
+ - readxl
+ - BradleyTerry2
+
+## Installation, Compilation, and Running Instructions
