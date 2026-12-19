@@ -94,4 +94,8 @@ The Bradley-Terry model produced ability scores for 189 countries. The countries
 The rankings of 16 Western European countries were compared to those produced by Hurka and Knill using the exact same countries. The comparisons produced a Spearman's rank correlation coefficient of 0.36 and a Kendall's rank correlation coefficient of 0.27. However, neither relationship was statistically significant, indicating weak agreement between the two rankings.
 
 ### Linear Regression Results
-| ![Legislative Restrictiveness vs. Firearm Deaths](Images/Legislative_Restrictiveness_vs._Firearm_Deaths.jpg) |  ![Legislative Restrictiveness vs. Illicit and Unregistered Firearms](Images/Legislative_Restrictiveness_vs._Illicit_and_Unregistered_Firearms.jpg) |
+![Legislative Restrictiveness vs. Illicit and Unregistered Firearms](Images/Legislative_Restrictiveness_vs._Illicit_and_Unregistered_Firearms.jpg)
+
+![Legislative Restrictiveness vs. Firearm Deaths](Images/Legislative_Restrictiveness_vs._Firearm_Deaths.jpg)
+
+The linear regression model identified a statistically significant negative relationship between firearm licensing restrictiveness and estimates of unregistered and illicit firearms, producing a p-value of 0.015 and a coefficient of -903. This suggests that more restrictive firearm licensing legislation was associated with a reduction in the number of illicit and unregistered firearms held by civilians. No statistically significant relationship was identified between firearm licensing restrictiveness and firearm-related deaths. These results do not establish causation between the variables.
