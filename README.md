@@ -29,3 +29,23 @@ This project was completed with guidance and support from Dr. Wu, whose support 
  - BradleyTerry2
 
 ## Installation, Compilation, and Running Instructions
+### Python
+1. Open Python Code/Pairwise_Comparisons.ipynb in Google Colab
+2. Install the following python libraries:
+``` bash
+!pip install pandas openai
+```
+3. Upload the Global Firearm Legislation Compared.xlsx to your Google Drive and make sure the file path in the notebook matches the datasets location
+4. Add your OpenAI API key to Google Colab Secrets with the name OPENAI_API_KEY
+5. Run the notebook in order to create pairwise comparisons
+6. The results will be exported as a csv file
+### R
+1. Open R Code/Pairwise Analysis.R in RStudio
+2. Install the following R package:
+``` bash
+install.packages(c("haven", "ggplot2", "stringr", "dplyr", "readxl", "BradleyTerry2"))
+```
+3. Retrieve input files from the Data Files folder
+4. Check that the file paths in the script are correct
+5. Run the code to create country rankings, validation stats, regression models, and visualizations
+
