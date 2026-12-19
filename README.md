@@ -100,7 +100,7 @@ The rankings of 16 Western European countries were compared to those produced by
 
 The linear regression model identified a statistically significant negative relationship between firearm licensing restrictiveness and estimates of unregistered and illicit firearms, producing a p-value of 0.015 and a coefficient of -903. This suggests that more restrictive firearm licensing legislation was associated with a reduction in the number of illicit and unregistered firearms held by civilians. No statistically significant relationship was identified between firearm licensing restrictiveness and firearm-related deaths. These results do not establish causation between the variables.
 
-##Limitations
+## Limitations
 The following limitations should be kept in mind when interpreting the results of this study:
 1. Legislative Data Availability: This study uses available legislative text to complete pairwise comparisons. Incomplete and inaccurate legislative text across countries can effect the reliability of the rankings produced.
 2. Large Language Model Comparisons: Pairwise comparisons are conducted using large language models, which may be sensitive to specific wording or structures in legislative text. Therefore, inconsistencies in the comparisons may exist.
