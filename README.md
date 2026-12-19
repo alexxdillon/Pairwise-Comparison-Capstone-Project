@@ -39,6 +39,7 @@ This project was completed with guidance and support from Dr. Wu, whose support 
 4. Add your OpenAI API key to Google Colab Secrets with the name OPENAI_API_KEY
 5. Run the notebook in order to create pairwise comparisons
 6. The results will be exported as a csv file
+
 ### R
 1. Open R Code/Pairwise Analysis.R in RStudio
 2. Install the following R package:
@@ -49,3 +50,42 @@ install.packages(c("haven", "ggplot2", "stringr", "dplyr", "readxl", "BradleyTer
 4. Check that the file paths in the script are correct
 5. Run the code to create country rankings, validation stats, regression models, and visualizations
 
+## Data Sources
+Listed below are the datasets used to examine firearm legislation and its relationship to illicit and unregistered firearm prevalence and firearm-related deaths:
+ - Firearm Legislation: Global firearm legislation data for 198 countries. Provides the legislation used in the pairwise comparisons.
+ - Population Counts: United Nations population data from 2017, used to calculate rates.
+ - Illicit and Unregistered Firearms: Small Arms Survey data used to examine the estimated number of unregistered and illicit firearms in 2017.
+ - Firearm-Related Deaths: Institute for Health Metrics and Evaluation (IHME) data used to examine firearm-related mortality in 2017.
+
+## Methodology
+### Legislative Coverage
+Firearm licensing legislation was examined across five different areas:
+1. Civilian Firearm Possession
+2. Minimum Age for Possession
+3. License/Permit Requirements
+4. Genuine Reason Requirements
+5. Mandatory Background Checks
+
+### Pairwise Comparisons
+An OpenAI large language model was used to compare national firearm licensing legislation across 189 countries. Each country was compared against 10 randomly selected countries, resulting in 1,890 comparisons. Each comparisons was conducted three times, with majority voting being used to determine the result of the comparisons.
+
+### Bradley-Terry Model
+The results from the pairwise comparisons were used to estimate the relative restrictiveness of firearm licensing legislation using a Bradley-Terry model. The model produced ability scores for each country based on its pairwise comparison outcomes, while also taking into account the relative strength of the countries it was compared against. These scores were then used to rank the restrictiveness of firearm licensing legislation across countries.
+
+### Validation
+The resulting rankings were compared against those produced by Hurka and Knill in 2010 to evaluate the relationship between the two rankings. Kendall's rank correlation and Spearman's rank correlation were used to measure the agreement between the two rankings.
+
+### Linear Regression
+Linear regression was used to examine the relationship between firearm legislation restrictiveness and firearm-related outcomes across countries. The study examined the relationship between the Bradley-Terry ability scores, estimates of unregistered and illicit firearms, and firearm-related deaths. Rates per 100,000 people were calculated for the firearm-related outcomes to account for differences in population size across countries.
+
+## Results
+### Country Rankings
+The Bradley-Terry model produced ability scores for 189 countries. The countries with the highest and lowest rankings and scores are shown below.
+
+| Most Restrictive | Ability Score | Ranking | Least Restrictive | Ability Score | Ranking |
+| --- | --- | --- | --- | --- | --- |
+| Palau | 13.53812 | 1 | Guinea | -2.34091 | 189 |
+| Micronesia (FSM) | 13.25822 | 2 | São Tomé and Príncipe | -2.31417 | 188 |
+| Timor-Leste | 13.13548 | 3 | Comoros | -2.06077 | 187 |
+| North Korea | 12.62793 | 4 | United States of America | -1.37265 | 186 |
+| Liberia | 12.42860 | 5 | Tonga | -1.16650 | 185 |
