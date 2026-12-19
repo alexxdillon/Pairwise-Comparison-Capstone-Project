@@ -7,7 +7,7 @@ library(readxl)
 library(BradleyTerry2)
 
 #Load pairwise comparison results
-results <- read.csv("all_country_comparisons.csv")
+results <- read.csv("comparisons.csv")
 
 #Standardize responses from pairwise comparisons
 results$Winner <- ifelse(
