@@ -99,3 +99,20 @@ The rankings of 16 Western European countries were compared to those produced by
 ![Legislative Restrictiveness vs. Firearm Deaths](Images/Legislative_Restrictiveness_vs._Firearm_Deaths.jpg)
 
 The linear regression model identified a statistically significant negative relationship between firearm licensing restrictiveness and estimates of unregistered and illicit firearms, producing a p-value of 0.015 and a coefficient of -903. This suggests that more restrictive firearm licensing legislation was associated with a reduction in the number of illicit and unregistered firearms held by civilians. No statistically significant relationship was identified between firearm licensing restrictiveness and firearm-related deaths. These results do not establish causation between the variables.
+
+##Limitations
+The following limitations should be kept in mind when interpreting the results of this study:
+1. Legislative Data Availability: This study uses available legislative text to complete pairwise comparisons. Incomplete and inaccurate legislative text across countries can effect the reliability of the rankings produced.
+2. Large Language Model Comparisons: Pairwise comparisons are conducted using large language models, which may be sensitive to specific wording or structures in legislative text. Therefore, inconsistencies in the comparisons may exist.
+3. Validation: Comparisons against Hurka and Knill's 2010 rankings are limited to 16 Western European countries. The date and scope of the original rankings limit the applicability of the validation results.
+4. Interpretation of the Rankings: The resulting rankings measure the restrictiveness of the text provided. They do not measure the extent of enforcement or implementation of such text.
+
+## Large Language Model Usage
+OpenAI's GPT-6 Luna model was used to conduct the pairwise comparisons on December 3, 2026. The model compared individual pairs of countries using legislative text that covered five key areas of firearm licensing. Each comparison was conducted three separate times to improve the reliability of the results.
+
+## References
+1. Alpers, Philip, Joel Negin, and Miles Lovell. “Global Firearms Legislation Compared.” figshare, 5 Aug. 2026, https://doi.org/10.6084/m9.figshare.32656452.
+2. Global Burden of Disease Collaborative Network. Global Burden of Disease Study 2017 (GBD 2017) Results. Institute for Health Metrics and Evaluation (IHME), 2018, https://vizhub.healthdata.org/gbd-results/.
+3. Hurka, Steffen, and Christoph Knill. “Does Regulation Matter? A Cross-National Analysis of the Impact of Gun Policies on Homicide and Suicide Rates.” Regulation & Governance, vol. 14, no. 4, 2020, pp. 617-860. https://doi.org/10.1111/rego.12235.
+4. Karp, Aaron. Estimating Global Civilian-Held Firearm Numbers. Small Arms Survey, June 2018, https://www.smallarmssurvey.org/sites/default/files/resources/SAS-BP-Civilian-Firearms-Numbers.pdf.
+5. United Nations. Department of Economic and Social Affairs, Population Division. Population Division Data Portal, United Nations, https://population.un.org/dataportal/home.
